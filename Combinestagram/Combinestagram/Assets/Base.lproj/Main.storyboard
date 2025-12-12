@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24127" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="1Z9-gu-Bkt">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Master-->
+        <scene sceneID="g7f-YQ-TDf">
+            <objects>
+                <navigationController title="Master" id="1Z9-gu-Bkt" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" id="1Lo-qh-lAg">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="BvC-Qk-wtT" kind="relationship" relationship="rootViewController" id="xoJ-J8-JyR"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ob5-9P-L2p" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-22" y="-625"/>
+        </scene>
+        <!--Combinestagram-->
+        <scene sceneID="8xV-yA-PXy">
+            <objects>
+                <viewController storyboardIdentifier="MainViewController" id="BvC-Qk-wtT" customClass="MainViewController" customModule="Combinestagram" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="EAX-Ut-F3a"/>
+                        <viewControllerLayoutGuide type="bottom" id="SX4-G6-Ryp"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="4Qn-FQ-QQw">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IKW-aU-W44">
+                                <rect key="frame" x="58.333333333333343" y="599" width="80" height="80"/>
+                                <color key="backgroundColor" red="0.67817674250000004" green="0.88699919869999999" blue="0.54654333939999999" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="IKW-aU-W44" secondAttribute="height" multiplier="1:1" id="FrD-1m-ZG9"/>
+                                    <constraint firstAttribute="height" constant="80" id="qOt-mH-mYL"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle2"/>
+                                <state key="normal" title="Clear"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="40"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="actionClear:" destination="BvC-Qk-wtT" eventType="touchUpInside" id="eMl-BK-eAU"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eMC-pg-R6I">
+                                <rect key="frame" x="254.66666666666663" y="599" width="80" height="80"/>
+                                <color key="backgroundColor" name="selectedControlColor" catalog="System" colorSpace="catalog"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="eMC-pg-R6I" secondAttribute="height" multiplier="1:1" id="akp-7b-jWG"/>
+                                    <constraint firstAttribute="height" constant="80" id="cWB-cE-8VT"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle2"/>
+                                <state key="normal" title="Save"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="40"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="actionSave:" destination="BvC-Qk-wtT" eventType="touchUpInside" id="Qz5-yx-zCN"/>
+                                </connections>
+                            </button>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="0DE-eU-Dvl">
+                                <rect key="frame" x="16" y="214.66666666666663" width="361" height="210"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="210" id="bKN-bO-ygR"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="layer.masksToBounds" value="YES"/>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="10"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth">
+                                        <integer key="value" value="1"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="mgI-7B-Ddc"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="0DE-eU-Dvl" firstAttribute="leading" secondItem="4Qn-FQ-QQw" secondAttribute="leadingMargin" id="EkU-ye-qmM"/>
+                            <constraint firstItem="eMC-pg-R6I" firstAttribute="centerX" secondItem="4Qn-FQ-QQw" secondAttribute="centerX" multiplier="1.5" id="FAs-7R-ezN"/>
+                            <constraint firstItem="eMC-pg-R6I" firstAttribute="centerY" secondItem="4Qn-FQ-QQw" secondAttribute="centerY" multiplier="1.5" id="FzP-Od-8zC"/>
+                            <constraint firstItem="IKW-aU-W44" firstAttribute="centerY" secondItem="4Qn-FQ-QQw" secondAttribute="centerY" multiplier="1.5" id="LPP-0H-0at"/>
+                            <constraint firstItem="0DE-eU-Dvl" firstAttribute="centerY" secondItem="4Qn-FQ-QQw" secondAttribute="centerY" multiplier="0.75" id="eZp-Z7-jrv"/>
+                            <constraint firstItem="IKW-aU-W44" firstAttribute="centerX" secondItem="4Qn-FQ-QQw" secondAttribute="centerX" multiplier="0.5" id="qii-NM-Uie"/>
+                            <constraint firstItem="0DE-eU-Dvl" firstAttribute="trailing" secondItem="4Qn-FQ-QQw" secondAttribute="trailingMargin" id="u5E-Cs-P2e"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Combinestagram" id="Ur9-tE-RkN">
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="Qwn-Ww-7lN">
+                            <connections>
+                                <action selector="actionAdd:" destination="BvC-Qk-wtT" id="5Zx-VF-16P"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="buttonClear" destination="IKW-aU-W44" id="SfG-0B-cFa"/>
+                        <outlet property="buttonSave" destination="eMC-pg-R6I" id="WOH-5g-xsx"/>
+                        <outlet property="imagePreview" destination="0DE-eU-Dvl" id="qyP-W9-UT1"/>
+                        <outlet property="itemAdd" destination="Qwn-Ww-7lN" id="TcR-nQ-AH6"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="8SI-lv-utA" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="766" y="-627"/>
+        </scene>
+        <!--Add Photos-->
+        <scene sceneID="TsT-Go-H7w">
+            <objects>
+                <collectionViewController storyboardIdentifier="PhotosViewController" title="Add Photos" id="YAt-B0-Wgd" customClass="PhotosViewController" customModule="Combinestagram" customModuleProvider="target" sceneMemberID="viewController">
+                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" prefetchingEnabled="NO" id="lv2-bG-fF6">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="3dY-ez-IBm">
+                            <size key="itemSize" width="80" height="80"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="8" minY="16" maxX="8" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                        <cells>
+                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="Cell" id="eyC-Os-ecu" customClass="PhotoCell" customModule="Combinestagram" customModuleProvider="target">
+                                <rect key="frame" x="8" y="16" width="80" height="80"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                                    <rect key="frame" x="0.0" y="0.0" width="80" height="80"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="mHn-vp-BII">
+                                            <rect key="frame" x="0.0" y="0.0" width="80" height="80"/>
+                                        </imageView>
+                                    </subviews>
+                                </view>
+                                <color key="backgroundColor" name="selectedControlColor" catalog="System" colorSpace="catalog"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="mHn-vp-BII" secondAttribute="trailing" id="W3B-jF-sES"/>
+                                    <constraint firstAttribute="bottom" secondItem="mHn-vp-BII" secondAttribute="bottom" id="Zhi-Iv-Pr6"/>
+                                    <constraint firstItem="mHn-vp-BII" firstAttribute="leading" secondItem="eyC-Os-ecu" secondAttribute="leading" id="fBp-Iw-7WM"/>
+                                    <constraint firstItem="mHn-vp-BII" firstAttribute="top" secondItem="eyC-Os-ecu" secondAttribute="top" id="sHg-rI-c5a"/>
+                                </constraints>
+                                <connections>
+                                    <outlet property="imageView" destination="mHn-vp-BII" id="4ZS-uU-6wd"/>
+                                </connections>
+                            </collectionViewCell>
+                        </cells>
+                        <connections>
+                            <outlet property="dataSource" destination="YAt-B0-Wgd" id="yBc-2j-8V0"/>
+                            <outlet property="delegate" destination="YAt-B0-Wgd" id="deN-0j-cnm"/>
+                        </connections>
+                    </collectionView>
+                </collectionViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="YiJ-GN-Qk2" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1564" y="-628"/>
+        </scene>
+    </scenes>
+</document>
